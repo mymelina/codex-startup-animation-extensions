@@ -1,13 +1,20 @@
-# RHINE LAB × CODEX · 莱茵生命开机动画
+# RHINE LAB × CODEX Startup UI Versions
 
-Standalone RHINE LAB × CODEX startup-animation UI demo (single-file HTML).
+Four standalone visual mockups exploring different versions of a RHINE LAB × CODEX startup interface. Each version is a single-file HTML page.
+
+| Version | File | Description |
+| --- | --- | --- |
+| R | `莱茵生命R.html` | Terminal boot sequence |
+| S | `莱茵生命S.html` | Startup animation |
+| V | `莱茵生命V.html` | System startup interface |
+| Z | `莱茵生命Z.html` | Neural launcher interface |
 
 ## Run
 
-Open `莱茵生命S.html` in a modern web browser. No build step is required.
+Open any HTML file in a modern web browser. No build step is required.
 
 ## Notes
 
-The page is a standalone HTML demo and links to related projects from its interface. The interface is a visual mockup; it is not an official RHINE LAB, Arknights, or Codex product.
+These are visual mockups, not official RHINE LAB, Arknights, or Codex products. Versions R, V, and Z may load web fonts from Google Fonts. Version S includes links to related projects in its interface.
 
 No license file is included. The source remains under its respective rights; public hosting does not grant permission to reuse it.
