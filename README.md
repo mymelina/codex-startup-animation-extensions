@@ -9,6 +9,10 @@ Four standalone visual mockups exploring different versions of a RHINE LAB × CO
 | V | `莱茵生命V.html` | System startup interface |
 | Z | `莱茵生命Z.html` | Neural launcher interface |
 
+## 展示视频
+
+视频展示了莱茵生命系列四种 Codex 启动动画：[观看 Bilibili 展示动画](https://www.bilibili.com/video/BV16k1qzMEwf)。
+
 ## Run
 
 Open any HTML file in a modern web browser. No build step is required.
